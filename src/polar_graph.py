@@ -119,7 +119,7 @@ def polar_graph_ind_cell(name: str, variables: list, etiquetas: list, date_test:
     fig.savefig(filename, dpi=300, bbox_inches='tight')  # Guardar con fondo transparente
     plt.close(fig)  # Cerrar la figura para liberar memoria
 
-    #CONTINUAR ask(injection_prompts_system["polar_graph"], injection_prompts_user["polar_graph"].format())
+    # CONTINUAR ask(injection_prompts_system["polar_graph"], injection_prompts_user["polar_graph"].format())
 
     return filename  # Retornar el nombre del archivo guardado
 #    plt.show()  # Mostrar el gráfico (opcional, para depuración)
